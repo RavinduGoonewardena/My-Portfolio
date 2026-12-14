@@ -16,7 +16,7 @@ thumbnail_alt: "Anteprima del report di confronto di LabelWatch"
 excerpt: "Lezioni apprese nello sviluppo di una pipeline Python che elabora in streaming gli archivi openFDA in DuckDB e confronta le revisioni tramite set_id."
 ---
 
-Ho sviluppato [LabelWatch](https://github.com/PhrogOfTheDay/label_watch) per andare oltre i dataset già puliti e pronti tipici dei notebook Jupyter. Lavorare con i dati reali delle etichette farmaceutiche dell'API openFDA ha significato affrontare schemi incoerenti, grandi archivi JSON e stato persistente sia da CLI che da interfaccia web.
+Ho sviluppato [LabelWatch](https://github.com/RavinduGoonewardena/label_watch) per andare oltre i dataset già puliti e pronti tipici dei notebook Jupyter. Lavorare con i dati reali delle etichette farmaceutiche dell'API openFDA ha significato affrontare schemi incoerenti, grandi archivi JSON e stato persistente sia da CLI che da interfaccia web.
 
 ## Superare i limiti dell'API con una cache ibrida
 

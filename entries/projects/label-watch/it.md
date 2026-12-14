@@ -15,7 +15,7 @@ thumbnail_alt: "Anteprima dell'interfaccia web NiceGUI di LabelWatch"
 label: "PROGETTO"
 role: "Creatore e Sviluppatore"
 technologies: [Python, DuckDB, openFDA API, Typer, NiceGUI, ijson, Ollama]
-code: "https://github.com/PhrogOfTheDay/label_watch"
+code: "https://github.com/RavinduGoonewardena/label_watch"
 demo: ""
 paper: ""
 excerpt: "Un'applicazione Python che recupera, memorizza in cache e confronta le etichette dei farmaci dall'API openFDA, con CLI interattiva e dashboard web NiceGUI."

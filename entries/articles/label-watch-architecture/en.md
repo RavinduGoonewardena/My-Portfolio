@@ -16,7 +16,7 @@ thumbnail_alt: "LabelWatch comparison report preview"
 excerpt: "Lessons from building a Python pipeline that streams openFDA bulk drug label archives into DuckDB and diffs revisions reliably by set_id."
 ---
 
-I built [LabelWatch](https://github.com/PhrogOfTheDay/label_watch) to go beyond working with clean, pre-processed datasets in Jupyter notebooks. Dealing with live pharmaceutical labeling data from the openFDA API meant dealing with  inconsistent schemas, large JSON archives, and handling automated data streaming, indexing and querying workflows. More information about specific features and demonstration can be found [here](https://www.linkedin.com/posts/ravindu-goonewardena-567a1437a_datascience-dataengineering-python-ugcPost-7537037540848156672-mMVu/)
+I built [LabelWatch](https://github.com/RavinduGoonewardena/label_watch) to go beyond working with clean, pre-processed datasets in Jupyter notebooks. Dealing with live pharmaceutical labeling data from the openFDA API meant dealing with  inconsistent schemas, large JSON archives, and handling automated data streaming, indexing and querying workflows. More information about specific features and demonstration can be found [here](https://www.linkedin.com/posts/ravindu-goonewardena-567a1437a_datascience-dataengineering-python-ugcPost-7537037540848156672-mMVu/)
 
 ## Working Around API Limits with a Hybrid Cache
 

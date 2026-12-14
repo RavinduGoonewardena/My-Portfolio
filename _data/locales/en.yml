@@ -14,7 +14,7 @@ navigation:
   cv: "CV"
 
 about:
-  - "I'm a developer building Python applications, machine learning models, and embedded systems projects on GitHub as PhrogOfTheDay."
+  - "I'm a developer building Python applications, machine learning models, and embedded systems projects on GitHub as RavinduGoonewardena."
   - "As seen across my publicly available repositories, my work spans data engineering and API tooling (such as LabelWatch), predictive modeling with Python and Jupyter notebooks (bank churn analysis, Parkinson's prediction, housing price prediction, and from-scratch regression algorithms), JavaScript utilities, and C++ firmware for ESP32."
   - "Here you'll find a selection of the projects and articles I've worked on."
 
