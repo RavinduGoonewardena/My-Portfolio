@@ -35,7 +35,7 @@ author:
   education: "Your Second Role or Field of Study"
   location: "Your City, Country"
   email: ""
-  github: "https://github.com/yourname"
+  github: "https://github.com/PhrogOfTheDay"
   linkedin: "https://linkedin.com/in/..."
   cv: "/files/cv.pdf"
 ```
@@ -66,7 +66,7 @@ role: "Machine Learning Engineering"
 technologies: [Python, PyTorch]
 thumbnail: "/images/projects/project-name/thumb.png"
 cover: "/images/projects/project-name/cover.png"
-code: "https://github.com/yourname/repo"
+code: "https://github.com/PhrogOfTheDay/repo"
 excerpt: "Short summary shown in listings."
 ---
 ```
