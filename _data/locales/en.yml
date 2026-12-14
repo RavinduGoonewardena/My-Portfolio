@@ -15,7 +15,7 @@ navigation:
 
 about:
   - "I'm a developer building Python applications, machine learning models, and embedded systems projects on GitHub as PhrogOfTheDay."
-  - "Across 21 public repositories, my work spans data engineering and API tooling (such as LabelWatch), predictive modeling with Python and Jupyter notebooks (bank churn analysis, Parkinson's prediction, housing price prediction, and from-scratch regression algorithms), JavaScript utilities, and C++ firmware for ESP32."
+  - "As seen across my publicly available repositories, my work spans data engineering and API tooling (such as LabelWatch), predictive modeling with Python and Jupyter notebooks (bank churn analysis, Parkinson's prediction, housing price prediction, and from-scratch regression algorithms), JavaScript utilities, and C++ firmware for ESP32."
   - "Here you'll find a selection of the projects and articles I've worked on."
 
 about_page:
@@ -24,16 +24,14 @@ about_page:
   sections:
     - title: "Background"
       paragraphs:
-        - "Replace this with a paragraph about your education, career path, or how you got started. Keep it to two or three sentences."
-        - "This second paragraph can add more detail: what you studied, where you've worked, or what shaped how you approach your field."
+        - "I'm currently an undergraduate student completing a degree in Information Technology specializing in AI/ML, with a secondary degree in Busines and Management"
+        - "I'm highly passionate about Software Development and Machine Learning, and I'm currently exploring new frameworks and technologies to familiarize myself with the full stack of development, which I believe will allow me to develop mroe complete and end to end applications. All repositories that have been and will continue to be published will detail this journey from a beginner in data science to a fully fledged software and machine learning developer."
     - title: "What I work on"
       paragraphs:
-        - "Describe the areas you focus on day to day: the kind of problems, technologies, or research questions you spend most of your time on."
-        - "Add a second paragraph if you want to go into more depth about a specific interest or specialization."
+        - "I work on a variety of projects, ranging from data engineering and API tooling to predictive modeling and embedded systems development. My work is driven by a passion for solving complex problems and I strive to ensure that each project I do is different from my past projects, to explore variety and to learn new skills. I also enjoy sharing my knowledge and experience with others, and I often write articles and tutorials to help others learn about the technologies and techniques I use."
     - title: "How I approach projects"
       paragraphs:
-        - "Describe your working style or values: what you optimize for, how you make decisions, or what a collaborator should expect from you."
-
+        - "My approach to any project is to first understand the problem and create a clear problem statement. I always aim to try to understand a business or real life application for each project I do, so I can make projects that will be useful in real life, not just doing projects that are technically impressive but have no real life applications. Additionally, AI has become a core part of how I work. I use AI extensively to research and make documentation on a problem before I start working on it; this ensures that I have access to all necessary information at the start itself, so I can focus on the actual development and implementation of the project, rather than spending time researching and documenting the problem as I go along."
 home:
   about_title: "About"
   recent_title: "Latest work and writings"
@@ -101,8 +99,6 @@ accessibility:
 footer:
   github: "GitHub"
   linkedin: "LinkedIn"
-  scholar: "Google Scholar"
-  orcid: "ORCID"
   copyright_symbol: "©"
 
 errors:

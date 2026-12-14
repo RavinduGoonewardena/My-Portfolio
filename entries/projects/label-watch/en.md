@@ -21,7 +21,7 @@ paper: ""
 excerpt: "A Python application that retrieves, caches, and diffs pharmaceutical drug labeling data from the openFDA API, with both a CLI and a NiceGUI web dashboard."
 ---
 
-LabelWatch is a Python application for monitoring pharmaceutical drug label changes using publicly available FDA data, allowing users to track specific labels by `set_id` and generate structured Markdown change reports.
+LabelWatch is a Python application for monitoring pharmaceutical drug label changes using publicly available FDA data, allowing users to track specific labels by `set_id` and generate structured Markdown change reports. More information about specific features and demonstration can be found [here](https://www.linkedin.com/posts/ravindu-goonewardena-567a1437a_datascience-dataengineering-python-ugcPost-7537037540848156672-mMVu/)
 
 ## Problem
 
