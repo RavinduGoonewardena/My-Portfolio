@@ -1,11 +1,11 @@
 locale: "en-US"
-title: "Your Name"
-description: "Software Engineer and Researcher"
+title: "PhrogOfTheDay"
+description: "Python, Machine Learning & Embedded Systems Developer"
 url: "https://phrogoftheday.github.io"
 baseurl: "/My-Portfolio-2"
 repository: "PhrogOfTheDay/My-Portfolio-2"
 timezone: "Europe/Rome"
-logo: "/images/profile.svg"
+logo: "/images/avatar.png"
 
 template:
   license_year: 2026
@@ -22,15 +22,15 @@ discussions:
   category_id: ""
 
 author:
-  name: "Your Name"
-  role: "Your Role"
-  education: "Your Second Role or Field of Study"
-  location: "Your City, Country"
+  name: "PhrogOfTheDay"
+  role: "Software & Machine Learning Developer"
+  education: "Python, Data Science & Embedded Systems"
+  location: ""
   email: ""
-  avatar: "/images/profile.svg"
+  avatar: "/images/avatar.png"
   cv: ""
-  github: "https://github.com/yourname"
-  linkedin: "https://www.linkedin.com/in/yourname"
+  github: "https://github.com/PhrogOfTheDay"
+  linkedin: ""
   scholar: ""
   orcid: ""
 

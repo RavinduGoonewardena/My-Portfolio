@@ -14,8 +14,8 @@ navigation:
   cv: "CV"
 
 about:
-  - "Sono un/una [il tuo ruolo], concentrato/a su [la tua area di competenza principale]."
-  - "Il mio lavoro spazia tra [ambito uno], [ambito due] e [ambito tre]. Mi interessano in particolare [gli argomenti che ti stanno a cuore]."
+  - "Sono uno sviluppatore che realizza applicazioni Python, modelli di machine learning e progetti embedded su GitHub come PhrogOfTheDay."
+  - "Nei miei 21 repository pubblici, il mio lavoro spazia dall'ingegneria dei dati e strumenti API (come LabelWatch) alla modellazione predittiva con Python e notebook Jupyter, fino a utility JavaScript e firmware C++ per ESP32."
   - "Qui trovi una selezione dei progetti e degli articoli su cui ho lavorato."
 
 about_page:
