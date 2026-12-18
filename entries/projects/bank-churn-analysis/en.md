@@ -7,8 +7,8 @@ slug: bank-churn-analysis
 permalink: /entries/bank-churn-analysis/
 date: 2026-12-18
 year: 2026
-image: ""
-thumbnail: ""
+image: "https://t3.ftcdn.net/jpg/08/08/99/46/360_F_808994683_OUZEZt581lOYP0H2zGRXMZKJ5g87jkjx.jpg"
+thumbnail: "https://static.vecteezy.com/system/resources/thumbnails/028/114/605/small/realistic-of-calculator-money-and-paper-with-graphic-chart-on-table-ai-generative-free-photo.jpg"
 cover: ""
 cover_alt: ""
 thumbnail_alt: ""
